@@ -16,7 +16,6 @@
 
 💻 Passionate about Full Stack Development and Backend Engineering
 
-⚡ Fun Fact:
 I enjoy solving DSA problems and building projects that solve real-world problems.
 
 ---
