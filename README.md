@@ -36,28 +36,95 @@
 
 </div>
 
-### `> featured_projects`
+
+<h3 align="center">⚡ FEATURED PROJECTS</h3>
 
 <div align="center">
 
-<a href="https://github.com/KotapatiSaiMounika/CatNet">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=KotapatiSaiMounika&repo=CatNet&theme=synthwave&hide_border=true"/>
-</a>
-<a href="https://github.com/KotapatiSaiMounika/realtime-chat-app">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=KotapatiSaiMounika&repo=realtime-chat-app&theme=synthwave&hide_border=true"/>
-</a>
-<a href="https://github.com/KotapatiSaiMounika/Backend_Ledger">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=KotapatiSaiMounika&repo=Backend_Ledger&theme=synthwave&hide_border=true"/>
-</a>
-<a href="https://github.com/KotapatiSaiMounika/cineXplain">
-<img src="https://github-readme-stats.vercel.app/api/pin/?username=KotapatiSaiMounika&repo=cineXplain&theme=synthwave&hide_border=true"/>
-</a>
+<table>
+<tr>
+<td width="50%" valign="top">
+
+<h3>🐈 CatNet</h3>
+
+Lost & Found platform for cats with AI-powered image similarity matching.
+
+<img src="https://img.shields.io/badge/AI-MobilenetV2-00e5ff?style=flat-square"/>
+<img src="https://img.shields.io/badge/Backend-FastAPI-bd00ff?style=flat-square"/>
+
+**React · Node.js · MongoDB · FastAPI**
+
+<a href="https://github.com/KotapatiSaiMounika/CatNet">↗ EXPLORE PROJECT</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>⚡ QuickChat</h3>
+
+Real-time messaging application with authentication and media sharing.
+
+<img src="https://img.shields.io/badge/Real--Time-Socket.IO-00e5ff?style=flat-square"/>
+<img src="https://img.shields.io/badge/Auth-JWT-bd00ff?style=flat-square"/>
+
+**React · Express · MongoDB · Socket.IO**
+
+<a href="https://github.com/KotapatiSaiMounika/realtime-chat-app">↗ EXPLORE PROJECT</a> · <a href="https://realtime-chat-app-xi-inky.vercel.app/">LIVE DEMO</a>
+
+</td>
+</tr>
+
+<tr>
+<td width="50%" valign="top">
+
+<h3>💳 Backend Ledger</h3>
+
+Financial backend with secure authentication, transaction handling and idempotency.
+
+<img src="https://img.shields.io/badge/Backend-Engineering-00e5ff?style=flat-square"/>
+<img src="https://img.shields.io/badge/Security-JWT-bd00ff?style=flat-square"/>
+
+**Node.js · Express · MongoDB · OAuth2**
+
+<a href="https://github.com/KotapatiSaiMounika/Backend_Ledger">↗ EXPLORE PROJECT</a> · <a href="https://backend-ledger-7e5z.onrender.com/">LIVE DEMO</a>
+
+</td>
+<td width="50%" valign="top">
+
+<h3>🎬 CineXplain</h3>
+
+Hybrid movie recommendation system with semantic embeddings and diversity-aware recommendations.
+
+<img src="https://img.shields.io/badge/ML-Recommendation-00e5ff?style=flat-square"/>
+<img src="https://img.shields.io/badge/AI-Semantic%20Search-bd00ff?style=flat-square"/>
+
+**Python · PyTorch · Streamlit · MMR**
+
+<a href="https://github.com/KotapatiSaiMounika/cineXplain">↗ EXPLORE PROJECT</a>
+
+</td>
+</tr>
+</table>
 
 </div>
 
-🧠 **Adaptive Aspect RAG** — Aspect-based multilingual retrieval and attribution verification.
+<h3 align="center">🧠 RESEARCH & EXPERIMENTS</h3>
 
-[Explore project](https://github.com/KotapatiSaiMounika/adaptive-aspect-rag)
+<div align="center">
+
+<a href="https://github.com/KotapatiSaiMounika/adaptive-aspect-rag">
+<img src="https://img.shields.io/badge/ADAPTIVE_ASPECT_RAG-Explore_Project-0d001a?style=for-the-badge&logo=github&logoColor=00e5ff"/>
+</a>
+
+<br/>
+
+Aspect-based retrieval for Hindi/Hinglish queries over English documents, with stance and attribution verification.
+
+<br/>
+
+<code>Python</code> <code>NLP</code> <code>RAG</code> <code>BM25</code>
+
+</div>
+
 
 ### `> contribution.exe`
 
