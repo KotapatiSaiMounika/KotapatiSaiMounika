@@ -33,7 +33,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts,react,nodejs,express,fastapi,mongodb,postgres,mysql,pytorch,docker,git,linux&theme=dark&perline=9"/>
+<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js,ts,react,nodejs,express,fastapi,mongodb,postgres,mysql,git,linux&theme=dark&perline=9"/>
 
 </div>
 
